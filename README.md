@@ -23,7 +23,7 @@
 | 🐍 **Snake** | Eat, grow and don't crash | Solo |
 | ❌ **Tic Tac Toe** | Get three in a row | 🤖 AI |
 | ✂️ **Rock, Paper, Scissors** | Pick your move and outguess your rival | 🤖 AI |
-| 🦋 **Moth Maze** | Take on the maze | |
+| 🦋 **Moth Maze** | Take on the maze avoid the other critters | | Solo |
 
 ## 🚀 Getting Started
 
@@ -44,20 +44,6 @@ To make a production build:
 npm run build
 npm run preview
 ```
-
-## 📸 Screenshots
-
-<!-- Put your images in a "screenshots" folder, then remove these comment markers.
-
-<div align="center">
-  <img src="screenshots/snake.png" alt="Snake" width="45%">
-  <img src="screenshots/moth-maze.png" alt="Moth Maze" width="45%">
-</div>
-
--->
-
-_Coming soon!_
-
 
 **Vinny Gonzalez** ([@vinnygonzalez-collab](https://github.com/vinnygonzalez-collab))
 
